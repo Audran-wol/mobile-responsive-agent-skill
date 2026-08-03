@@ -27,7 +27,7 @@ npx skills add ./audranlab-mobile-responsive-agent-skill-v2.0.0 \
 ## Install after GitHub publishing
 
 ```bash
-npx skills add audrantechlab/mobile-responsive-agent-skill \
+npx skills add Audran-wol/mobile-responsive-agent-skill \
   --skill mobile-responsive-design
 ```
 

@@ -34,7 +34,7 @@ The open `mobile-responsive-design` Agent Skill teaches agents to:
 ## Install
 
 ```bash
-npx skills add audrantechlab/mobile-responsive-agent-skill   --skill mobile-responsive-design
+npx skills add Audran-wol/mobile-responsive-agent-skill   --skill mobile-responsive-design
 ```
 
 ## What changes in the agent workflow

@@ -31,8 +31,8 @@
     },
     {
       "path": "PUBLISHING.md",
-      "sha256": "eaa1897a71d220eab859b6159865782a01d0e1b787b2402d8494827803dbeb1c",
-      "bytes": 1435
+      "sha256": "fe2984ca19acfc6c3243e8e733b8faff9060bd7ffa04a84cb920d72008745c1e",
+      "bytes": 1429
     },
     {
       "path": "QUALITY-REPORT.md",
@@ -41,8 +41,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "99cc6ca169cfe260c7abed0cae6efa80eeb9ca966dd06b3816b5585e56725b5c",
-      "bytes": 2146
+      "sha256": "0c1e3693ade04805dde0bebbe32af2138a1baa5d98f0d3d9a393dca4caf627ea",
+      "bytes": 2143
     },
     {
       "path": "SOURCES.md",
@@ -51,13 +51,13 @@
     },
     {
       "path": "TREE.txt",
-      "sha256": "64061e3566ae4dc32047f36071db80d4afe318d3dfaf91295a7cb3240edac7e9",
-      "bytes": 3118
+      "sha256": "f7b4ca7bb17f6b330575c22f19f1ddee3182bad51634d49fb08076f884b4ba18",
+      "bytes": 3127
     },
     {
       "path": "blog/mobile-responsive-design-agent-skill.md",
-      "sha256": "e1c038b287373476902557d062d29ab718cec8932b2abff616742a1e44688b41",
-      "bytes": 3110
+      "sha256": "a79adc94aee45a9be4675d92f0ff66b87695d535c5ff588a8c99011b0dbdaa83",
+      "bytes": 3107
     },
     {
       "path": "governance/CONTRIBUTING.md",

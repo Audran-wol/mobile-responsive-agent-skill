@@ -5,7 +5,7 @@
 Recommended repository name:
 
 ```text
-audrantechlab/mobile-responsive-agent-skill
+Audran-wol/mobile-responsive-agent-skill
 ```
 
 Push this package to the repository root. Keep the skill at:
@@ -29,14 +29,14 @@ npx skills add . --skill mobile-responsive-design --agent claude-code
 ```bash
 git add .
 git commit -m "feat: mobile responsive skill"
-git tag v1.0.0
+git tag v2.0.0
 git push origin main --tags
 ```
 
 ## 4. Public install command
 
 ```bash
-npx skills add audrantechlab/mobile-responsive-agent-skill   --skill mobile-responsive-design
+npx skills add Audran-wol/mobile-responsive-agent-skill   --skill mobile-responsive-design
 ```
 
 ## 5. Test triggering
