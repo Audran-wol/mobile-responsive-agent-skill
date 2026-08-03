@@ -1,0 +1,71 @@
+{
+  "purpose": "Practical responsive verification fixtures. These are test dimensions, not breakpoint targets.",
+  "viewports": [
+    {
+      "id": "minimum-reflow",
+      "width": 320,
+      "height": 568,
+      "touch": true,
+      "priority": "required"
+    },
+    {
+      "id": "compact-android",
+      "width": 360,
+      "height": 800,
+      "touch": true,
+      "priority": "required"
+    },
+    {
+      "id": "compact-ios",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "priority": "required"
+    },
+    {
+      "id": "large-phone",
+      "width": 430,
+      "height": 932,
+      "touch": true,
+      "priority": "required"
+    },
+    {
+      "id": "tablet-portrait",
+      "width": 768,
+      "height": 1024,
+      "touch": true,
+      "priority": "required"
+    },
+    {
+      "id": "tablet-landscape",
+      "width": 1024,
+      "height": 768,
+      "touch": true,
+      "priority": "required"
+    },
+    {
+      "id": "desktop",
+      "width": 1440,
+      "height": 900,
+      "touch": false,
+      "priority": "required"
+    },
+    {
+      "id": "short-landscape",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "priority": "high-risk-flows"
+    }
+  ],
+  "stress": [
+    "200% browser zoom or equivalent 320 CSS pixel reflow",
+    "portrait and landscape",
+    "keyboard-only operation",
+    "touch-sized targets",
+    "virtual keyboard open for input flows",
+    "long localized content",
+    "loading empty error and dense states",
+    "reduced motion and text spacing overrides when applicable"
+  ]
+}

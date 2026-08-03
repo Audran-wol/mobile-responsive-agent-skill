@@ -1,0 +1,2 @@
+.shell { min-block-size: 100dvh; }
+.composer { position: sticky; inset-block-end: 0; padding-block-end: max(1rem, env(safe-area-inset-bottom)); }

@@ -1,0 +1,110 @@
+{
+  "version": "2.0.0",
+  "target_score": 85,
+  "hard_gate_failure_caps_score_at": 59,
+  "minimum_category_ratio": 0.6,
+  "categories": [
+    {
+      "id": "task-hierarchy",
+      "label": "Task clarity and hierarchy",
+      "points": 15,
+      "checks": [
+        "mobile user job is explicit",
+        "first viewport communicates orientation and state",
+        "primary action and decision data are clear"
+      ]
+    },
+    {
+      "id": "ordering",
+      "label": "Information ordering",
+      "points": 10,
+      "checks": [
+        "P0/P1/P2 are intentional",
+        "record anatomy matches scanning behavior",
+        "secondary metadata is deferred appropriately"
+      ]
+    },
+    {
+      "id": "composition",
+      "label": "Responsive composition",
+      "points": 15,
+      "checks": [
+        "regions are transformed rather than compressed",
+        "intrinsic layout works through intermediate widths",
+        "no unintended page overflow"
+      ]
+    },
+    {
+      "id": "navigation-actions",
+      "label": "Navigation and action design",
+      "points": 10,
+      "checks": [
+        "current location and back are clear",
+        "primary and secondary actions have hierarchy",
+        "sticky controls are safe"
+      ]
+    },
+    {
+      "id": "surfaces",
+      "label": "Surface-specific decisions",
+      "points": 10,
+      "checks": [
+        "tables/lists/charts/filters/overlays match their task",
+        "dense data remains usable",
+        "detail paths preserve context"
+      ]
+    },
+    {
+      "id": "interaction-accessibility",
+      "label": "Interaction and accessibility",
+      "points": 15,
+      "checks": [
+        "touch and keyboard work",
+        "targets and focus are safe",
+        "zoom/reflow/semantics/contrast pass"
+      ]
+    },
+    {
+      "id": "states-resilience",
+      "label": "States and resilience",
+      "points": 10,
+      "checks": [
+        "loading empty error long-content and keyboard-open states work",
+        "state restoration is predictable",
+        "feedback and recovery are clear"
+      ]
+    },
+    {
+      "id": "visual-craft",
+      "label": "Visual craft and consistency",
+      "points": 10,
+      "checks": [
+        "alignment and spacing rhythm are consistent",
+        "type and status hierarchy are clear",
+        "density is controlled without decorative clutter"
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "Performance and stability",
+      "points": 5,
+      "checks": [
+        "layout shift is controlled",
+        "mobile-only hidden payload is avoided",
+        "interaction remains responsive"
+      ]
+    }
+  ],
+  "hard_gates": [
+    "primary-task-completable",
+    "p0-visible",
+    "no-page-horizontal-overflow",
+    "navigation-clear",
+    "overlay-exit-clear",
+    "keyboard-sticky-safe",
+    "accessibility-baseline",
+    "destructive-action-safe",
+    "states-resilient",
+    "rendered-evidence-present"
+  ]
+}

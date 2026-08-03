@@ -1,0 +1,458 @@
+{
+  "name": "audranlab-mobile-responsive-agent-skill",
+  "version": "2.0.0",
+  "skill": "mobile-responsive-design",
+  "file_count": 91,
+  "files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "ed6d531c4428c82c72a9be2665e1c9a6d89f6d8845061da9969bdc533003ad85",
+      "bytes": 304
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "c2640701b26d7486eb3fc544847627286841ea5aa58d983c0f4a2dc0f47ca820",
+      "bytes": 339
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "faf547c69c488153cd87fde6c8c7a0e40003d6875d01fdb9190e0c2c6d736318",
+      "bytes": 644
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "23090a9988d5c8e096e9123446a082cffeaf698cf9ee8553fd94fac834fc5c33",
+      "bytes": 414
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b174daaef27cd2ab641c57d5b460d2ab9cb37b7da4f4a974c05c8b69f4e0512a",
+      "bytes": 1072
+    },
+    {
+      "path": "PUBLISHING.md",
+      "sha256": "eaa1897a71d220eab859b6159865782a01d0e1b787b2402d8494827803dbeb1c",
+      "bytes": 1435
+    },
+    {
+      "path": "QUALITY-REPORT.md",
+      "sha256": "888de36c893214c3b235cfc46af4eb782f414312542ea2134912229bae9f413f",
+      "bytes": 981
+    },
+    {
+      "path": "README.md",
+      "sha256": "99cc6ca169cfe260c7abed0cae6efa80eeb9ca966dd06b3816b5585e56725b5c",
+      "bytes": 2146
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "1a1592f7457eb31476f870433366a715445bc07117c5fe223ed2c22f6c8d00dd",
+      "bytes": 3812
+    },
+    {
+      "path": "TREE.txt",
+      "sha256": "64061e3566ae4dc32047f36071db80d4afe318d3dfaf91295a7cb3240edac7e9",
+      "bytes": 3118
+    },
+    {
+      "path": "blog/mobile-responsive-design-agent-skill.md",
+      "sha256": "e1c038b287373476902557d062d29ab718cec8932b2abff616742a1e44688b41",
+      "bytes": 3110
+    },
+    {
+      "path": "governance/CONTRIBUTING.md",
+      "sha256": "1d46bd79068a29bcb5ecf28751f96041b60737acf2d71af822f56914ea3e17cf",
+      "bytes": 451
+    },
+    {
+      "path": "governance/coverage-gaps.md",
+      "sha256": "9e91481ec88cf9eeb0459d28e6df86f87961738fe8c15f486a1f243e04e8b723",
+      "bytes": 472
+    },
+    {
+      "path": "governance/rule-registry.json",
+      "sha256": "3ebda5380f4c11e6803cf7750a92f6b1247a0729b9dc09e35d8e2df8e37a4467",
+      "bytes": 68692
+    },
+    {
+      "path": "skills/mobile-responsive-design/SKILL.md",
+      "sha256": "9697e177cf873ecf65ddecdebcedec7e6f091935da0b8bd9909418016b28a494",
+      "bytes": 15737
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/mobile-acceptance-checklist.md",
+      "sha256": "3f4d07f2fc0c48da1543164619372e4780f58f825b29e244d0238c87e121df0e",
+      "bytes": 1734
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/mobile-product-brief.md",
+      "sha256": "1464a3bfd128e09e14c446d953ba80404c95754dbfe2897f00fc0f38ae93af44",
+      "bytes": 707
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/mobile-product-quality-scorecard.json",
+      "sha256": "c289051bf4ed4d18596d4c84d3be3e0a57b1f8f3cbc9fea078075cc76d8a47c6",
+      "bytes": 2942
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/mobile-review.json",
+      "sha256": "4a584f3613e84e1b48a2b684badf8344737b7cccceda5e844c18f9c4c036a3c4",
+      "bytes": 679
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/mobile-table-decision.md",
+      "sha256": "7156e85a0e4f3ef87dfa5a790e154e51e712854d895321ebe301dc6fa16c04a1",
+      "bytes": 792
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/playwright-responsive.spec.ts",
+      "sha256": "3a30762a160d699281226fde38ad2f3ff0ea10e5c1c52ca45d39040d96e4943d",
+      "bytes": 5636
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/responsive-decision-brief.md",
+      "sha256": "67ba51bd5894f69d777a015aa11614820d5df6e6654735eaa2a80e5b5523d2bf",
+      "bytes": 824
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/review-report.md",
+      "sha256": "e77cb067eacfd6822fc647e47aa88ea123d9dbe9f93fddb2abb83bd9d145bb41",
+      "bytes": 465
+    },
+    {
+      "path": "skills/mobile-responsive-design/assets/viewport-test-matrix.json",
+      "sha256": "9d7d3a33069af3fcfba9294f6973fbdc970507a1bfa83d147be23ad130fcf199",
+      "bytes": 1560
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/README.md",
+      "sha256": "3203efb3327b4972d7671f6144dce38ca6220e469dd3056a7f0ac968ad1390cb",
+      "bytes": 337
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/broken-mobile-dashboard.md",
+      "sha256": "2b252422c21169cb163f82e28b6bc141f6b8183793280d5cd9e509c7d3537a70",
+      "bytes": 1263
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/chart.md",
+      "sha256": "ee832ac88ca7de8aadc0a8fb3e325ea86eb19f106387057bb42069258a2c83e3",
+      "bytes": 490
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/chat-interface.md",
+      "sha256": "afd9ff31f3be461bd0015ac20975625fa685019a3f35e666084d847c9b64559c",
+      "bytes": 612
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/comparison-table-preserved.md",
+      "sha256": "523cf1a3fc1b7ef495ba09c595ebdcc45ba33a84dbcb6164810aa7693d7929e5",
+      "bytes": 518
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/comparison-table.md",
+      "sha256": "e526c66e0793a5f7beadbf8227ee9a326f849e38ea4de0bb522d7f7e654207ca",
+      "bytes": 563
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/dashboard.md",
+      "sha256": "63f15747ce1059f0bfd5ee4e76ff10a212ebca84db9bbf0a4699df0c662f07c2",
+      "bytes": 631
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/date-filter-mobile-sheet.md",
+      "sha256": "107f4c82163b9c5626ab9148c26660835e164a2aaa82c5103c8380a3723eb579",
+      "bytes": 465
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/dialog.md",
+      "sha256": "7b47d8e55364957537ea55ce25b81a39371ebeb7e75a7b935db39ad821b06d46",
+      "bytes": 510
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/editor-preview.md",
+      "sha256": "f8a665a9f4b9fa0c4aba6634a6da62329948929f634be860b4e74b2cb544c9aa",
+      "bytes": 469
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/file-upload.md",
+      "sha256": "f15c1787f329be472d49a6b5198c55937f8b9cc7b490c8e78334a3ac1661928a",
+      "bytes": 486
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/filters.md",
+      "sha256": "6359d2b6b1889b6ca14c792a9132d14faa0277c35738de1d36b23dbb05102834",
+      "bytes": 524
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/history-popover-to-sheet.md",
+      "sha256": "68ac6587ce07e6ab4500b698d55dbeea362d3881ab91fce2927efdfc603555c6",
+      "bytes": 577
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/landing-page.md",
+      "sha256": "667ccfb575b1150b6315048e669090e5eb9ff69f87cc6405dd9b3065704a6801",
+      "bytes": 619
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/mobile-form.md",
+      "sha256": "8b657c2cdd1fad2ad31ef6d4cf8c928baafe3b1a9166bda958201f4acdbb8da2",
+      "bytes": 565
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/mobile-navigation-priority.md",
+      "sha256": "6c1792cb65f24094181a5268273770523b271e5c7c15932feb42f6452bede7ad",
+      "bytes": 550
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/navigation.md",
+      "sha256": "6ce86d6b272ee5e894028b46f767f53a9c15b98d11c5e1543ec0e83a6d10c440",
+      "bytes": 475
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/opportunity-table-mobile.md",
+      "sha256": "a487753cbf9f005dca9e66aafbb3efb0099fe7099f87794dd2392e7282fa93d7",
+      "bytes": 880
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/sticky-actions.md",
+      "sha256": "a52d8f01fdad574f5eb4dc29adcafe6ad4addf1b4f08776e39dd5f738eef067a",
+      "bytes": 544
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/tabs.md",
+      "sha256": "bc8e45d86de661b20d514afcf8f0a6eeb9b6c3e55432481adf15d9ebadb86734",
+      "bytes": 481
+    },
+    {
+      "path": "skills/mobile-responsive-design/exemplars/toolbar.md",
+      "sha256": "ffa62900be9e3ffc4ad64be09b2de2f84a0ef3f7302695c9da67f7e608293eda",
+      "bytes": 515
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/accessibility.md",
+      "sha256": "f5aa95544e202f82cd24abb3b4f98ecd836be80f44da34a7fbdd67a7ee1ddc82",
+      "bytes": 1724
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/actions-toolbars.md",
+      "sha256": "2bf76e2e6e3cb7d7c7dd206e14ca6ace628ca8ea83733b2543d6f7285018fcc4",
+      "bytes": 1832
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/anti-patterns.md",
+      "sha256": "1bc2bce0377ffc94ca0661461e7569ae6fe82cf95eeb58d4e813970e2955ca8c",
+      "bytes": 2228
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/breakpoint-strategy.md",
+      "sha256": "646c07712e2e26a5f2b41901dd7bafd3e13aa8051c1b02103238b1255ffed279",
+      "bytes": 1976
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/calendars-date-time.md",
+      "sha256": "c655890536dc6c0410ce8f49d8baec571299ae7cfecfb9105b318141ba636333",
+      "bytes": 1221
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/charts-visualization.md",
+      "sha256": "3e697305f08942911fa1a49d2e702d7d0edbb4806eb910b168f6344fd8096e14",
+      "bytes": 1366
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/component-transformations.md",
+      "sha256": "01a23c3b4d14967a708cedd51d3d69f9f54cc9633a5bdcccd8229f7e37f2975b",
+      "bytes": 2401
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/content-ordering.md",
+      "sha256": "8f5589fec292a9a47006733d346f4fdfc7af3af60a6be374dbcea32db1a0bcd3",
+      "bytes": 2839
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/core-principles.md",
+      "sha256": "041bfca9a8cc3d54248df75aa73fe4886b65e2c018c9c3a7be645046a80169f6",
+      "bytes": 2217
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/dashboards-kpis.md",
+      "sha256": "0a8c62598cc6158cbd98d05e20d755bf257abc74f183bb0396f5c29aa2ab9d66",
+      "bytes": 1743
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/feedback-states.md",
+      "sha256": "b14586786ac39d4e7892b09357d312abdf60cbb8148c2027343b443e520a5532",
+      "bytes": 1653
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/filters-search-sort.md",
+      "sha256": "0cbfe941d0458560f780b1093bbcd55bf476fd3127427c694eaf2a886db38298",
+      "bytes": 1770
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/forms-mobile-keyboard.md",
+      "sha256": "16ffdf68eb1dbca727a0a7f6be10727eeddb2bfe964a52f104cf31a116aa58a0",
+      "bytes": 1865
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/framework-recipes.md",
+      "sha256": "b8b930d100cc09b24a88235f8afe9c9a597d9bc61520325c6f6751df8c439c7f",
+      "bytes": 2048
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/information-hierarchy.md",
+      "sha256": "f60137d2e7e43484661ff67ef06205c6025dab04a16a36735e5e035e7620f0db",
+      "bytes": 2709
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/input-interaction.md",
+      "sha256": "7d01fbf5f381a0eec1b2865e669003934d34ec93f13b212e5f74f56c2b922911",
+      "bytes": 1993
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/intrinsic-layout.md",
+      "sha256": "13049e25a4c241f1132b4c023fc87f8c6d95f5c6deecbf73b78e551c8f6c2bba",
+      "bytes": 2428
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/lists-records-cards.md",
+      "sha256": "4e5dc001b1d4cf7dc46686e773d185f098fe660a62d8c60ce93bf6c898babae0",
+      "bytes": 2087
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/media.md",
+      "sha256": "358c7a600467f118e641cc626d5604a15fb89a9c2b46ee3458a2567d636d07ba",
+      "bytes": 1266
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/mobile-product-strategy.md",
+      "sha256": "e82795f9acd1dbaacb03fc51b10c2e5fd06535aaaa5c040bd541b5ec1aebf7bc",
+      "bytes": 2297
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/mobile-quality-gates.md",
+      "sha256": "b8cfb5bb283c404dea1d09e86b91e9b8e2ff57afdbe29cc26df67a1571ffb799",
+      "bytes": 2025
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/navigation.md",
+      "sha256": "5672d465769d1c82a9c9f1c3b5e7f456456e155b59fd1b4e9478424cab263076",
+      "bytes": 2002
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/overlays.md",
+      "sha256": "adf8bc822d701f156e9c619a242cef749cc87ed18d94519a61b92d09beec4666",
+      "bytes": 1932
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/performance.md",
+      "sha256": "7bbb7e430256437213089c06d7e1b521ac71ed19dea1e4eed973d4d12b9e70dc",
+      "bytes": 1383
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/platform-neutral-patterns.md",
+      "sha256": "ed5be93f06af462c8436f155ed4dd3ef1b8f1a26fed5683a8a563b5a626b3655",
+      "bytes": 1904
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/tables-dense-data.md",
+      "sha256": "4b66aeec653023858bf006f6d28bf9b9d1ba42144e71656d982d69f25d33d4b4",
+      "bytes": 4157
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/typography-content.md",
+      "sha256": "4079d4b0d2330f9f9115b4ca27e3f8dd0c89b1d6d21ad3f13473e2fe830d69a7",
+      "bytes": 1550
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/verification.md",
+      "sha256": "d284796b5092197f7cb77b58506b00a12b87a3eafdd88da9bad9de7b2c65f17a",
+      "bytes": 2181
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/viewport-safe-area.md",
+      "sha256": "852463c61b1ddd3fd2d1194cfaa612f0a8fc5339be07587f9e2bb6febbecec3f",
+      "bytes": 2164
+    },
+    {
+      "path": "skills/mobile-responsive-design/references/visual-craft.md",
+      "sha256": "3a1fc96a417bb4232f561a2ec7fcfdee08af4bfd9a130609fb74b25c8a2b7f65",
+      "bytes": 2274
+    },
+    {
+      "path": "skills/mobile-responsive-design/scripts/audit_responsive.py",
+      "sha256": "79c20775d5f1bacfa9bd78e1ed034e46b9558a50362f7364c490697424dffb04",
+      "bytes": 6047
+    },
+    {
+      "path": "skills/mobile-responsive-design/scripts/score_mobile_review.py",
+      "sha256": "fca6859203be8bf89315e6d7495bcdebe5a8e1e842b1c39a7a31627e074d037a",
+      "bytes": 2220
+    },
+    {
+      "path": "skills/mobile-responsive-design/scripts/validate_skill.py",
+      "sha256": "c533ae052cd3e76484cb19427401e4f070add1d2c0d17ab308a5a10469365cb3",
+      "bytes": 5742
+    },
+    {
+      "path": "skills.sh.json",
+      "sha256": "1a57634acda371c2358e9a48d11de210c70666cbc7ddb17ad5943fbfffb53ee1",
+      "bytes": 317
+    },
+    {
+      "path": "tooling/evals/application-cases.json",
+      "sha256": "5f7b4507dcab818797482efee81ef85fdb8c246c722c497b13e93c5bc8c0373a",
+      "bytes": 6982
+    },
+    {
+      "path": "tooling/evals/rubric.md",
+      "sha256": "84eeebe4a98720c97e7756b3c58ad86a211315d5a3a0c472bde373953cd3c807",
+      "bytes": 2476
+    },
+    {
+      "path": "tooling/evals/trigger-cases.json",
+      "sha256": "aa222440e67c8096a8a8c662265535b7c1f8cf6e5b89d4cd1bf915d750129468",
+      "bytes": 3205
+    },
+    {
+      "path": "tooling/fixtures/01-overflow-mask-after.css",
+      "sha256": "6c809c675ed6e1b7924dc8586fc931e241d9a1c2d12c40dc8156eda4b20a1b0c",
+      "bytes": 108
+    },
+    {
+      "path": "tooling/fixtures/01-overflow-mask-before.css",
+      "sha256": "e879c481aff35b109a07f940dedb325393170702b3ed869cc9d10095fe1245fe",
+      "bytes": 76
+    },
+    {
+      "path": "tooling/fixtures/02-toolbar-after.tsx",
+      "sha256": "02c7a56e20d297ad89183963b6a76938884a74653d7be17d6c942100583dce27",
+      "bytes": 157
+    },
+    {
+      "path": "tooling/fixtures/02-toolbar-before.tsx",
+      "sha256": "c8d3e8ba171f48a9b8627e4aea006b2e0ed70ab4361ec7a6e75283735f0e4b79",
+      "bytes": 96
+    },
+    {
+      "path": "tooling/fixtures/03-shell-after.css",
+      "sha256": "75e56850b86ba39768a73e406783e8dab131c67bd4e2e8c954906351a3d4fce5",
+      "bytes": 146
+    },
+    {
+      "path": "tooling/fixtures/03-shell-before.css",
+      "sha256": "83f10f7b878b43c9a5821984526d7dcfb0a8e81913a86acb5fcaf17c87675165",
+      "bytes": 68
+    },
+    {
+      "path": "tooling/fixtures/04-table-after.md",
+      "sha256": "b04d0121785eb2bcc74104749c608b06dbb9b8a36bc12fa5d35a38d6d2781922",
+      "bytes": 130
+    },
+    {
+      "path": "tooling/fixtures/04-table-before.md",
+      "sha256": "22ff9800a8534abbdb746c4bfc88cf3328e725b417a559723bc32a2baeeff886",
+      "bytes": 81
+    }
+  ]
+}

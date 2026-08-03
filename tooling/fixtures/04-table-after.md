@@ -1,0 +1,1 @@
+Preserved semantic comparison table in a contained horizontal region, kept feature names available, and added a focused-plan mode.

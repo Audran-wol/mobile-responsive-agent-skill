@@ -1,0 +1,2 @@
+.hero { inline-size: min(100% - 2rem, 75rem); margin-inline: auto; }
+.hero__content { min-inline-size: 0; }

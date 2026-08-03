@@ -1,0 +1,122 @@
+[
+  {
+    "query": "Make this dashboard actually usable on mobile, not just stacked cards.",
+    "should_trigger": true
+  },
+  {
+    "query": "The page has horizontal scrolling at 375px. Fix the root cause.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you redesign this desktop navbar for phones and tablets?",
+    "should_trigger": true
+  },
+  {
+    "query": "Our filter sidebar takes over the entire phone screen. Improve it.",
+    "should_trigger": true
+  },
+  {
+    "query": "This modal is impossible to use when the iPhone keyboard opens.",
+    "should_trigger": true
+  },
+  {
+    "query": "Review the Tailwind breakpoints in this React page and harden small screens.",
+    "should_trigger": true
+  },
+  {
+    "query": "The comparison table is terrible on a phone but users still need to compare columns.",
+    "should_trigger": true
+  },
+  {
+    "query": "Make the chat composer work with mobile browser chrome and safe areas.",
+    "should_trigger": true
+  },
+  {
+    "query": "The chart labels overlap on mobile and tooltips only work on hover.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit this checkout at 320px, landscape, and 200% zoom.",
+    "should_trigger": true
+  },
+  {
+    "query": "My cards look fine at 390px but break between tablet and desktop.",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn the right inspector into a good compact-width interaction.",
+    "should_trigger": true
+  },
+  {
+    "query": "The bottom CTA covers validation messages when typing.",
+    "should_trigger": true
+  },
+  {
+    "query": "Make this page responsive across split-screen and embedded containers.",
+    "should_trigger": true
+  },
+  {
+    "query": "Can you verify that every mobile state works, including empty and error?",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a native SwiftUI settings screen for iOS.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize this PostgreSQL query.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write unit tests for my backend authentication service.",
+    "should_trigger": false
+  },
+  {
+    "query": "Generate an Android Jetpack Compose bottom navigation.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what CSS grid is.",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert this CSV to JSON.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my API rate limiting implementation.",
+    "should_trigger": false
+  },
+  {
+    "query": "Rewrite this marketing paragraph.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a React hook for fetching data; no UI changes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix a TypeScript type error in a server-only file.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a printable A4 invoice.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up a Dockerfile for Next.js.",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this accessibility article.",
+    "should_trigger": false
+  },
+  {
+    "query": "Create a database schema for users and organizations.",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a logo for my mobile app.",
+    "should_trigger": false
+  }
+]

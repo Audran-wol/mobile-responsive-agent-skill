@@ -1,0 +1,1 @@
+Converted all table rows to cards and removed three comparison columns on mobile.

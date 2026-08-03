@@ -1,0 +1,28 @@
+{
+  "route": "/example",
+  "hard_gates": {
+    "primary-task-completable": false,
+    "p0-visible": false,
+    "no-page-horizontal-overflow": false,
+    "navigation-clear": false,
+    "overlay-exit-clear": false,
+    "keyboard-sticky-safe": false,
+    "accessibility-baseline": false,
+    "destructive-action-safe": false,
+    "states-resilient": false,
+    "rendered-evidence-present": false
+  },
+  "scores": {
+    "task-hierarchy": 0,
+    "ordering": 0,
+    "composition": 0,
+    "navigation-actions": 0,
+    "surfaces": 0,
+    "interaction-accessibility": 0,
+    "states-resilience": 0,
+    "visual-craft": 0,
+    "performance": 0
+  },
+  "evidence": [],
+  "limitations": []
+}

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "dashboard-transform",
+    "prompt": "Make a desktop analytics dashboard excellent on mobile.",
+    "must_include": [
+      "mobile user job",
+      "region transformations",
+      "inspector sheet or alternate",
+      "table strategy",
+      "viewport matrix"
+    ],
+    "must_avoid": [
+      "stack every card",
+      "overflow-x-hidden"
+    ]
+  },
+  {
+    "id": "keyboard-form",
+    "prompt": "Fix a checkout form whose save bar is covered by the mobile keyboard.",
+    "must_include": [
+      "keyboard-open testing",
+      "focused field visibility",
+      "safe area",
+      "in-flow or adaptive action",
+      "preserve values"
+    ],
+    "must_avoid": [
+      "disable zoom",
+      "fixed height"
+    ]
+  },
+  {
+    "id": "comparison-table",
+    "prompt": "Make a pricing comparison table work on phones.",
+    "must_include": [
+      "comparison task",
+      "contained horizontal scroll or focused comparison",
+      "identifiers",
+      "discoverability",
+      "semantics"
+    ],
+    "must_avoid": [
+      "automatic cards",
+      "page horizontal scroll"
+    ]
+  },
+  {
+    "id": "nav-seven-items",
+    "prompt": "Adapt a seven-item desktop navigation for mobile.",
+    "must_include": [
+      "destination hierarchy",
+      "current location",
+      "visible priority or drawer rationale",
+      "focus restore",
+      "long labels"
+    ],
+    "must_avoid": [
+      "unlabeled hamburger as automatic answer"
+    ]
+  },
+  {
+    "id": "chart-hover",
+    "prompt": "The chart works by hover and labels overlap on mobile.",
+    "must_include": [
+      "analytical question",
+      "tap and keyboard detail",
+      "series reduction or selection",
+      "text summary",
+      "legible labels"
+    ],
+    "must_avoid": [
+      "smaller labels only"
+    ]
+  },
+  {
+    "id": "chat-safe-area",
+    "prompt": "Harden a chat UI for iOS Safari and Android Chrome.",
+    "must_include": [
+      "dynamic viewport",
+      "safe area",
+      "virtual keyboard",
+      "composer growth",
+      "one main scroll region"
+    ],
+    "must_avoid": [
+      "blind 100vh",
+      "fixed bottom without padding"
+    ]
+  },
+  {
+    "id": "intermediate-width",
+    "prompt": "The page is fine on phone and desktop but broken around 850px.",
+    "must_include": [
+      "continuous resizing",
+      "content-derived breakpoint",
+      "intrinsic constraints",
+      "container query consideration"
+    ],
+    "must_avoid": [
+      "device-model breakpoint"
+    ]
+  },
+  {
+    "id": "responsive-audit",
+    "prompt": "Review this page and tell me if it is fully responsive.",
+    "must_include": [
+      "rendered evidence",
+      "viewports",
+      "states",
+      "input modes",
+      "limitations"
+    ],
+    "must_avoid": [
+      "source inspection claim"
+    ]
+  },
+  {
+    "id": "editor-preview",
+    "prompt": "Adapt a side-by-side editor and preview to phones.",
+    "must_include": [
+      "mode substitution",
+      "draft state persistence",
+      "preview state",
+      "keyboard",
+      "split view when capacity exists"
+    ],
+    "must_avoid": [
+      "two tiny columns"
+    ]
+  },
+  {
+    "id": "filter-sidebar",
+    "prompt": "Improve a search results page with persistent filters on mobile.",
+    "must_include": [
+      "active-filter summary",
+      "filter sheet or alternative",
+      "result count",
+      "state/back preservation",
+      "primary sort"
+    ],
+    "must_avoid": [
+      "all filters before results"
+    ]
+  },
+  {
+    "id": "record-ordering",
+    "prompt": "Turn a desktop opportunities table into an excellent mobile scanning experience.",
+    "must_include": [
+      "mobile scanning key",
+      "P0 P1 P2 fields",
+      "identity status decision metric order",
+      "detail path",
+      "row action hierarchy"
+    ],
+    "must_avoid": [
+      "all fields equally visible",
+      "automatic cards"
+    ]
+  },
+  {
+    "id": "comparison-versus-list",
+    "prompt": "Decide whether this six-column dataset should become cards, a list, or remain a table on mobile.",
+    "must_include": [
+      "task classification",
+      "comparison requirement",
+      "column priority",
+      "representation rationale",
+      "semantics"
+    ],
+    "must_avoid": [
+      "viewport-only decision"
+    ]
+  },
+  {
+    "id": "clipped-tabs",
+    "prompt": "The third top navigation destination is half visible on a phone.",
+    "must_include": [
+      "navigation level",
+      "destination frequency",
+      "current location",
+      "compact pattern rationale",
+      "no clipping"
+    ],
+    "must_avoid": [
+      "overflow hidden",
+      "silent removal"
+    ]
+  },
+  {
+    "id": "history-popover",
+    "prompt": "A desktop activity-history popover begins outside the mobile viewport.",
+    "must_include": [
+      "sheet or route decision",
+      "title and close",
+      "single scroll region",
+      "background inertness",
+      "focus restore"
+    ],
+    "must_avoid": [
+      "width-only patch"
+    ]
+  },
+  {
+    "id": "date-filter-sheet",
+    "prompt": "Redesign a large calendar date filter for compact screens.",
+    "must_include": [
+      "presets",
+      "selected range summary",
+      "mobile sheet or route",
+      "safe actions",
+      "locale and range state"
+    ],
+    "must_avoid": [
+      "desktop anchored popover"
+    ]
+  },
+  {
+    "id": "kpi-priority",
+    "prompt": "A dashboard has eight equal KPI cards. Make it top-level on mobile.",
+    "must_include": [
+      "monitoring question",
+      "top KPIs",
+      "alert priority",
+      "trend context",
+      "detail path"
+    ],
+    "must_avoid": [
+      "stack all eight equally"
+    ]
+  },
+  {
+    "id": "action-hierarchy",
+    "prompt": "A mobile toolbar has seven visible actions including delete.",
+    "must_include": [
+      "primary action",
+      "frequency and consequence",
+      "secondary overflow",
+      "destructive separation",
+      "target size"
+    ],
+    "must_avoid": [
+      "seven icon-only controls"
+    ]
+  },
+  {
+    "id": "first-viewport",
+    "prompt": "Review whether the first mobile viewport communicates the page and next action.",
+    "must_include": [
+      "orientation",
+      "current state",
+      "primary action",
+      "decision-critical information",
+      "evidence"
+    ],
+    "must_avoid": [
+      "above-the-fold everything"
+    ]
+  },
+  {
+    "id": "mobile-record-detail",
+    "prompt": "Design a mobile record list and detail flow that preserves filters and scroll position.",
+    "must_include": [
+      "record anatomy",
+      "detail route or sheet",
+      "state restoration",
+      "back behavior",
+      "long identities"
+    ],
+    "must_avoid": [
+      "reset on return"
+    ]
+  },
+  {
+    "id": "visual-craft",
+    "prompt": "The mobile page technically fits but feels amateur and cluttered.",
+    "must_include": [
+      "alignment",
+      "spacing rhythm",
+      "type hierarchy",
+      "surface hierarchy",
+      "action hierarchy"
+    ],
+    "must_avoid": [
+      "more shadows and cards as default"
+    ]
+  }
+]
