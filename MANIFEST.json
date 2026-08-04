@@ -1,8 +1,8 @@
 {
   "name": "audranlab-mobile-responsive-agent-skill",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "skill": "mobile-responsive-design",
-  "file_count": 91,
+  "file_count": 93,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -15,14 +15,34 @@
       "bytes": 339
     },
     {
+      "path": "blog/mobile-responsive-design-agent-skill.md",
+      "sha256": "a79adc94aee45a9be4675d92f0ff66b87695d535c5ff588a8c99011b0dbdaa83",
+      "bytes": 3107
+    },
+    {
       "path": "CHANGELOG.md",
-      "sha256": "faf547c69c488153cd87fde6c8c7a0e40003d6875d01fdb9190e0c2c6d736318",
-      "bytes": 644
+      "sha256": "fabbfefc61ca8900004b5d5398b785578a98650cfce4c3d0ff82e05d024a4600",
+      "bytes": 1557
     },
     {
       "path": "CLAUDE.md",
       "sha256": "23090a9988d5c8e096e9123446a082cffeaf698cf9ee8553fd94fac834fc5c33",
       "bytes": 414
+    },
+    {
+      "path": "governance/CONTRIBUTING.md",
+      "sha256": "1d46bd79068a29bcb5ecf28751f96041b60737acf2d71af822f56914ea3e17cf",
+      "bytes": 451
+    },
+    {
+      "path": "governance/coverage-gaps.md",
+      "sha256": "9e91481ec88cf9eeb0459d28e6df86f87961738fe8c15f486a1f243e04e8b723",
+      "bytes": 472
+    },
+    {
+      "path": "governance/rule-registry.json",
+      "sha256": "3ebda5380f4c11e6803cf7750a92f6b1247a0729b9dc09e35d8e2df8e37a4467",
+      "bytes": 68692
     },
     {
       "path": "LICENSE",
@@ -41,43 +61,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "0c1e3693ade04805dde0bebbe32af2138a1baa5d98f0d3d9a393dca4caf627ea",
-      "bytes": 2143
-    },
-    {
-      "path": "SOURCES.md",
-      "sha256": "1a1592f7457eb31476f870433366a715445bc07117c5fe223ed2c22f6c8d00dd",
-      "bytes": 3812
-    },
-    {
-      "path": "TREE.txt",
-      "sha256": "f7b4ca7bb17f6b330575c22f19f1ddee3182bad51634d49fb08076f884b4ba18",
-      "bytes": 3127
-    },
-    {
-      "path": "blog/mobile-responsive-design-agent-skill.md",
-      "sha256": "a79adc94aee45a9be4675d92f0ff66b87695d535c5ff588a8c99011b0dbdaa83",
-      "bytes": 3107
-    },
-    {
-      "path": "governance/CONTRIBUTING.md",
-      "sha256": "1d46bd79068a29bcb5ecf28751f96041b60737acf2d71af822f56914ea3e17cf",
-      "bytes": 451
-    },
-    {
-      "path": "governance/coverage-gaps.md",
-      "sha256": "9e91481ec88cf9eeb0459d28e6df86f87961738fe8c15f486a1f243e04e8b723",
-      "bytes": 472
-    },
-    {
-      "path": "governance/rule-registry.json",
-      "sha256": "3ebda5380f4c11e6803cf7750a92f6b1247a0729b9dc09e35d8e2df8e37a4467",
-      "bytes": 68692
-    },
-    {
-      "path": "skills/mobile-responsive-design/SKILL.md",
-      "sha256": "9697e177cf873ecf65ddecdebcedec7e6f091935da0b8bd9909418016b28a494",
-      "bytes": 15737
+      "sha256": "fc5b4dd62673a5b2a1dbfcb1725de2405b235308deeaa148a570c308022e25f8",
+      "bytes": 2854
     },
     {
       "path": "skills/mobile-responsive-design/assets/mobile-acceptance-checklist.md",
@@ -91,7 +76,7 @@
     },
     {
       "path": "skills/mobile-responsive-design/assets/mobile-product-quality-scorecard.json",
-      "sha256": "c289051bf4ed4d18596d4c84d3be3e0a57b1f8f3cbc9fea078075cc76d8a47c6",
+      "sha256": "69f9d4e7dab907e56278d5f5ac563bb0f36b980b788293f031843bd722e16a15",
       "bytes": 2942
     },
     {
@@ -123,11 +108,6 @@
       "path": "skills/mobile-responsive-design/assets/viewport-test-matrix.json",
       "sha256": "9d7d3a33069af3fcfba9294f6973fbdc970507a1bfa83d147be23ad130fcf199",
       "bytes": 1560
-    },
-    {
-      "path": "skills/mobile-responsive-design/exemplars/README.md",
-      "sha256": "3203efb3327b4972d7671f6144dce38ca6220e469dd3056a7f0ac968ad1390cb",
-      "bytes": 337
     },
     {
       "path": "skills/mobile-responsive-design/exemplars/broken-mobile-dashboard.md",
@@ -215,6 +195,11 @@
       "bytes": 880
     },
     {
+      "path": "skills/mobile-responsive-design/exemplars/README.md",
+      "sha256": "3203efb3327b4972d7671f6144dce38ca6220e469dd3056a7f0ac968ad1390cb",
+      "bytes": 337
+    },
+    {
       "path": "skills/mobile-responsive-design/exemplars/sticky-actions.md",
       "sha256": "a52d8f01fdad574f5eb4dc29adcafe6ad4addf1b4f08776e39dd5f738eef067a",
       "bytes": 544
@@ -296,8 +281,8 @@
     },
     {
       "path": "skills/mobile-responsive-design/references/framework-recipes.md",
-      "sha256": "b8b930d100cc09b24a88235f8afe9c9a597d9bc61520325c6f6751df8c439c7f",
-      "bytes": 2048
+      "sha256": "002b481593c8d22b86161f6b2a3d25aaf29616353206589cbb79973e72aa37a3",
+      "bytes": 4793
     },
     {
       "path": "skills/mobile-responsive-design/references/information-hierarchy.md",
@@ -380,9 +365,14 @@
       "bytes": 2274
     },
     {
+      "path": "skills/mobile-responsive-design/scripts/__pycache__/audit_responsive.cpython-312.pyc",
+      "sha256": "7bec6c1969fd8f6aa115bf4b4e5945963f17845c766c4945ba234f4c0c2b47c4",
+      "bytes": 14684
+    },
+    {
       "path": "skills/mobile-responsive-design/scripts/audit_responsive.py",
-      "sha256": "79c20775d5f1bacfa9bd78e1ed034e46b9558a50362f7364c490697424dffb04",
-      "bytes": 6047
+      "sha256": "88a756f4e28064c9a9a06be4f4b1c9656560640d28b04da82f35f7951af5c4b5",
+      "bytes": 10171
     },
     {
       "path": "skills/mobile-responsive-design/scripts/score_mobile_review.py",
@@ -390,14 +380,34 @@
       "bytes": 2220
     },
     {
+      "path": "skills/mobile-responsive-design/scripts/test_audit.py",
+      "sha256": "12a51e8d3563a176f39c579967b95d0adf19875b3361db2bc62251b95957dfc2",
+      "bytes": 1916
+    },
+    {
       "path": "skills/mobile-responsive-design/scripts/validate_skill.py",
-      "sha256": "c533ae052cd3e76484cb19427401e4f070add1d2c0d17ab308a5a10469365cb3",
+      "sha256": "58501a849f012e148f07afb87df399eb04c82ad1dfbb88ff9a87b506d244098c",
       "bytes": 5742
+    },
+    {
+      "path": "skills/mobile-responsive-design/scripts/verify_responsive.py",
+      "sha256": "fcae452780242638a6a3934a138cd78e5e51de84ac591887440ad357991b0af3",
+      "bytes": 6306
+    },
+    {
+      "path": "skills/mobile-responsive-design/SKILL.md",
+      "sha256": "7a5f400042115df02fc41b611bc686ea6ea04602a8761005a667899a094fc4be",
+      "bytes": 16522
     },
     {
       "path": "skills.sh.json",
       "sha256": "1a57634acda371c2358e9a48d11de210c70666cbc7ddb17ad5943fbfffb53ee1",
       "bytes": 317
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "1a1592f7457eb31476f870433366a715445bc07117c5fe223ed2c22f6c8d00dd",
+      "bytes": 3812
     },
     {
       "path": "tooling/evals/application-cases.json",
@@ -453,6 +463,11 @@
       "path": "tooling/fixtures/04-table-before.md",
       "sha256": "22ff9800a8534abbdb746c4bfc88cf3328e725b417a559723bc32a2baeeff886",
       "bytes": 81
+    },
+    {
+      "path": "TREE.txt",
+      "sha256": "f7b4ca7bb17f6b330575c22f19f1ddee3182bad51634d49fb08076f884b4ba18",
+      "bytes": 3127
     }
   ]
 }

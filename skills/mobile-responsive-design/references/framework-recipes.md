@@ -47,3 +47,81 @@ Confirm arbitrary-value support and project linting rules.
 ## CSS logical properties
 
 Prefer `inline-size`, `block-size`, `margin-inline`, and `padding-inline` in shared components when internationalization or multiple writing directions are relevant.
+
+## Copy-paste recipe card (Tailwind + React)
+
+Concrete starting points for the patterns you reach for most. Confirm the project's Tailwind version, arbitrary-value support, and design tokens before pasting.
+
+### Dynamic-viewport shell with safe areas
+
+```tsx
+<div className="min-h-[100dvh] flex flex-col">
+  <main className="flex-1 min-w-0 overflow-y-auto px-4 pt-[env(safe-area-inset-top)]" />
+  <nav className="sticky bottom-0 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2" />
+</div>
+```
+
+Use `dvh`, not `vh`, so mobile browser chrome does not clip the shell. `min-w-0` lets the scroll region shrink instead of forcing page overflow.
+
+### Column-priority table (keep identifiers, drop low-priority columns)
+
+```tsx
+<table className="w-full">
+  <thead>
+    <tr>
+      <th className="text-left">Name</th>{/* P0 identifier — always shown */}
+      <th className="text-right">Amount</th>{/* P0 decision data */}
+      <th className="hidden sm:table-cell">Owner</th>{/* P1 */}
+      <th className="hidden md:table-cell">Updated</th>{/* P2 */}
+    </tr>
+  </thead>
+</table>
+```
+
+Hide by priority with `hidden sm:table-cell` / `hidden md:table-cell`. Never hide the identifier or the decision field.
+
+### Table ⇄ cards toggle at a breakpoint
+
+```tsx
+{/* Cards below md: one scannable record per row */}
+<ul className="md:hidden divide-y">
+  {rows.map((r) => (
+    <li key={r.id} className="py-3">
+      <div className="flex items-baseline justify-between gap-2">
+        <span className="font-medium truncate">{r.name}</span>
+        <span className="tabular-nums">{r.amount}</span>
+      </div>
+      <p className="text-sm text-muted-foreground truncate">{r.owner}</p>
+    </li>
+  ))}
+</ul>
+
+{/* Real table from md up */}
+<table className="hidden md:table w-full">{/* ...same data... */}</table>
+```
+
+Use this for scanning/lookup. For genuine comparison, keep one contained, horizontally scrollable table instead of splitting into cards.
+
+### Container-query card (adapts to its slot, not the viewport)
+
+```tsx
+<div className="@container">
+  <article className="grid gap-3 @sm:grid-cols-[6rem_1fr]">
+    <img className="w-full @sm:w-24 rounded" />
+    <div className="min-w-0" />
+  </article>
+</div>
+```
+
+Container queries let the same component reflow correctly in a sidebar, a grid cell, or a full-width row.
+
+### Shrinkable flex row (the usual overflow culprit)
+
+```tsx
+<div className="flex items-center gap-2">
+  <span className="min-w-0 truncate">{longTitle}</span>
+  <button className="shrink-0">Action</button>
+</div>
+```
+
+A flex child defaults to `min-width: auto` and refuses to shrink below its content, pushing the row past the viewport. `min-w-0` on the text child fixes overflow at the source; `shrink-0` protects the action.

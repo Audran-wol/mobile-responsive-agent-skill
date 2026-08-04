@@ -41,14 +41,28 @@ states, run the hard gates and quality scorecard, and provide rendered evidence.
 Do not shrink desktop UI, mask overflow, or convert every table to cards.
 ```
 
-## Validate
+## Validate and verify
 
 ```bash
+# structural validation of the skill package
 python skills/mobile-responsive-design/scripts/validate_skill.py
+
+# static audit (P1-P2 by default; add --verbose for P3)
 python skills/mobile-responsive-design/scripts/audit_responsive.py ./src
-python skills/mobile-responsive-design/scripts/score_mobile_review.py \
-  skills/mobile-responsive-design/assets/mobile-review.json
+
+# apply the deterministic fixes only (h-screen -> h-[100dvh], 100vh -> 100dvh)
+python skills/mobile-responsive-design/scripts/audit_responsive.py ./src --fix --dry-run
+
+# audit -> seed a review skeleton -> score it
+python skills/mobile-responsive-design/scripts/audit_responsive.py ./src --emit-review review.json
+python skills/mobile-responsive-design/scripts/score_mobile_review.py review.json
+
+# rendered proof: boots Playwright across the viewport matrix, screenshots + pass/fail JSON
+# (degrades honestly with exit 3 if no browser is installed)
+python skills/mobile-responsive-design/scripts/verify_responsive.py http://localhost:3000
 ```
+
+Rendered verification requires `pip install playwright && playwright install chromium`.
 
 ## License
 

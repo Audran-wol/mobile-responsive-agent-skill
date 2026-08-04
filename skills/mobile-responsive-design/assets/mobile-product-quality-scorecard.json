@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "target_score": 85,
   "hard_gate_failure_caps_score_at": 59,
   "minimum_category_ratio": 0.6,

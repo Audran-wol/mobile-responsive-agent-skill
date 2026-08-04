@@ -22,8 +22,8 @@ version_match = re.search(r"^\s*version:\s*[\"']?([^\"'\n]+)", frontmatter, re.M
 
 if not name_match or name_match.group(1).strip() != skill_root.name:
     errors.append("frontmatter name must match the skill directory")
-if not version_match or version_match.group(1).strip() != "2.0.0":
-    errors.append("frontmatter metadata.version must be 2.0.0")
+if not version_match or version_match.group(1).strip() != "2.0.1":
+    errors.append("frontmatter metadata.version must be 2.0.1")
 if len(text.splitlines()) > 500:
     errors.append("SKILL.md exceeds the recommended 500-line limit")
 if description_match:

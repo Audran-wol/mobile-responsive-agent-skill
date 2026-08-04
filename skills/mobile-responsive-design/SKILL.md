@@ -14,7 +14,7 @@ license: MIT
 compatibility: Works with repository-local coding agents. Optional validators require Python 3.10+. Playwright templates require a project Playwright installation.
 metadata:
   author: Audran Tech Lab
-  version: "2.0.0"
+  version: "2.0.1"
   homepage: audrantechlab.online
   methodology: task-first-platform-neutral-mobile-product-design
 ---
@@ -24,6 +24,17 @@ metadata:
 Create a deliberate mobile product experience. Do not shrink a desktop page, copy one platform's visual style, or judge quality from a single screenshot.
 
 This skill combines product hierarchy, responsive architecture, interaction design, accessibility, data-display decisions, visual craft, and rendered verification.
+
+## Decision loop (start here)
+
+Run this on every surface. The sections below are the deep library behind each step.
+
+1. **Classify the surface** — table, list, form, dashboard, nav, overlay, media, or chart.
+2. **Name the mobile job** — the one outcome, plus the P0 fact and action it depends on.
+3. **Pick a transformation verb** — reflow, stack, prioritize, collapse, defer, or convert. Never just shrink.
+4. **Fix overflow at the source** — the offending child, not `overflow-x-hidden` on the shell.
+5. **Preserve P0** — orientation, current state, primary action, and decision data stay visible and reachable.
+6. **Verify rendered** — run `scripts/verify_responsive.py <url>` across the viewport matrix; screenshots plus no page-level horizontal scroll are the proof.
 
 ## 1. Resolve the task mode
 
