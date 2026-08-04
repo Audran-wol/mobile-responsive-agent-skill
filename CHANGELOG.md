@@ -8,6 +8,7 @@
 - Added `audit_responsive.py --emit-review` to seed the scorer's JSON directly from an audit.
 - Added `verify_responsive.py`: a runnable Playwright entrypoint that renders the viewport matrix, asserts no page-level horizontal scroll, reports tap-target sizes, and dumps screenshots + pass/fail JSON — with an honest no-browser degraded mode (exit 3).
 - Led `SKILL.md` with a 6-step decision loop; added a concrete Tailwind/React recipe card to `references/framework-recipes.md`.
+- Closed spec-coverage gaps with 4 new enforced rules (122 → 126): `mr.action.thumb-zone` (primary action in the reachable zone), `mr.input.target-spacing` (~8px between targets), `mr.forms.inline-validation` (validate at the field, not only at submit), `mr.forms.no-focus-zoom` (16px inputs to prevent iOS auto-zoom without disabling zoom).
 
 ## 2.0.0 — 2026-08-02
 

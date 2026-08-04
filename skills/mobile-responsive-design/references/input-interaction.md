@@ -8,7 +8,7 @@ Do not use width as a proxy for touch capability. A laptop may have touch; a pho
 
 WCAG 2.2 AA defines a 24-by-24 CSS-pixel minimum with exceptions. For primary and frequent controls, use a more comfortable 44–48 CSS-pixel target. The visible icon can be smaller if the interactive hit area is large enough.
 
-Check target spacing in dense headers, tables, pagination, chips, segmented controls, and icon toolbars.
+Check target spacing in dense headers, tables, pagination, chips, segmented controls, and icon toolbars. Keep at least ~8 CSS pixels of clear space between adjacent tap targets so a thumb cannot trigger the wrong one; widen this in dense clusters and for destructive controls.
 
 ## Hover
 
@@ -47,4 +47,4 @@ Prefer activation on release/click rather than the initial pointer-down event, a
 
 ## One-handed use
 
-Place frequent actions where they are reachable without making destructive or irreversible actions easy to trigger accidentally. Do not use one-handed reach as a reason to duplicate controls without clear state synchronization.
+Place frequent actions where they are reachable without making destructive or irreversible actions easy to trigger accidentally. The bottom-center of the screen is the easiest thumb zone for one-handed use; the top corners are the hardest. Put the primary, high-frequency action in the reachable zone (a bottom bar or bottom-anchored control), and keep rarely used or destructive actions out of the accidental-tap path. Do not use one-handed reach as a reason to duplicate controls without clear state synchronization.

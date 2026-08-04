@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "description": "Governed platform-neutral mobile product and responsive design rules.",
-  "rule_count": 122,
+  "rule_count": 126,
   "rules": [
     {
       "id": "mr.viewport.meta",
@@ -216,7 +216,7 @@
       "title": "Use comfortable frequent targets",
       "category": "interaction",
       "level": "should",
-      "statement": "Use approximately 44\u201348 CSS-pixel targets for primary and frequent controls.",
+      "statement": "Use approximately 44–48 CSS-pixel targets for primary and frequent controls.",
       "source": "skills/mobile-responsive-design/references/input-interaction.md",
       "verification": "Measure high-frequency buttons, icons, tabs, rows, and fields.",
       "exceptions": [],
@@ -1588,6 +1588,58 @@
       "owner": "audranlab-mobile-product-design-maintainers",
       "status": "active",
       "reviewed": "2026-08-02"
+    },
+    {
+      "id": "mr.action.thumb-zone",
+      "title": "Place the primary action in the reachable thumb zone",
+      "category": "actions",
+      "level": "should",
+      "statement": "Position the primary, high-frequency action in the one-handed thumb zone (bottom-anchored), and keep destructive or rare actions out of the accidental-tap path.",
+      "source": "skills/mobile-responsive-design/references/input-interaction.md",
+      "verification": "Simulate one-handed reach at 360-430px widths; confirm the primary action sits in the bottom reachable zone and destructive controls do not.",
+      "exceptions": [],
+      "owner": "audranlab-responsive-maintainers",
+      "status": "active",
+      "reviewed": "2026-08-04"
+    },
+    {
+      "id": "mr.input.target-spacing",
+      "title": "Keep adequate spacing between tap targets",
+      "category": "accessibility",
+      "level": "should",
+      "statement": "Keep at least about 8 CSS pixels of clear space between adjacent tap targets, and more in dense clusters and around destructive controls.",
+      "source": "skills/mobile-responsive-design/references/input-interaction.md",
+      "verification": "Measure gaps between adjacent interactive controls in headers, tables, pagination, chips, and icon toolbars at compact widths.",
+      "exceptions": [],
+      "owner": "audranlab-responsive-maintainers",
+      "status": "active",
+      "reviewed": "2026-08-04"
+    },
+    {
+      "id": "mr.forms.inline-validation",
+      "title": "Validate form fields inline, not only at submit",
+      "category": "forms",
+      "level": "should",
+      "statement": "Validate at the field (on blur or as it becomes valid) and show the error adjacent to the control; a single submit-time summary is insufficient when the offending field is scrolled off screen.",
+      "source": "skills/mobile-responsive-design/references/forms-mobile-keyboard.md",
+      "verification": "Enter invalid values and confirm each error appears at its field before and after submit, reachable without hunting.",
+      "exceptions": [],
+      "owner": "audranlab-responsive-maintainers",
+      "status": "active",
+      "reviewed": "2026-08-04"
+    },
+    {
+      "id": "mr.forms.no-focus-zoom",
+      "title": "Prevent input focus zoom without disabling zoom",
+      "category": "forms",
+      "level": "should",
+      "statement": "Give text-entry controls a computed font-size of at least 16 CSS pixels so mobile browsers do not auto-zoom on focus; do not disable user zoom in viewport metadata to work around it.",
+      "source": "skills/mobile-responsive-design/references/forms-mobile-keyboard.md",
+      "verification": "Focus each text input on a real iOS browser and confirm the viewport does not jump, while pinch-zoom remains enabled.",
+      "exceptions": [],
+      "owner": "audranlab-responsive-maintainers",
+      "status": "active",
+      "reviewed": "2026-08-04"
     }
   ]
 }

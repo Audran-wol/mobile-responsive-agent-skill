@@ -21,8 +21,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "fabbfefc61ca8900004b5d5398b785578a98650cfce4c3d0ff82e05d024a4600",
-      "bytes": 1557
+      "sha256": "0a7bab03816680aeab9d9eb8417838f58c4fa80d26f0d648b91405b2f462a243",
+      "bytes": 1901
     },
     {
       "path": "CLAUDE.md",
@@ -41,8 +41,8 @@
     },
     {
       "path": "governance/rule-registry.json",
-      "sha256": "3ebda5380f4c11e6803cf7750a92f6b1247a0729b9dc09e35d8e2df8e37a4467",
-      "bytes": 68692
+      "sha256": "54abc242a640da579b848aa76045e39396a920b9230d3df80d79f97412357e6c",
+      "bytes": 73256
     },
     {
       "path": "LICENSE",
@@ -276,8 +276,8 @@
     },
     {
       "path": "skills/mobile-responsive-design/references/forms-mobile-keyboard.md",
-      "sha256": "16ffdf68eb1dbca727a0a7f6be10727eeddb2bfe964a52f104cf31a116aa58a0",
-      "bytes": 1865
+      "sha256": "5cd042d0616cfd2862e0c13c53cd96ea2cc739295809724f686cac910b137df7",
+      "bytes": 2543
     },
     {
       "path": "skills/mobile-responsive-design/references/framework-recipes.md",
@@ -291,8 +291,8 @@
     },
     {
       "path": "skills/mobile-responsive-design/references/input-interaction.md",
-      "sha256": "7d01fbf5f381a0eec1b2865e669003934d34ec93f13b212e5f74f56c2b922911",
-      "bytes": 1993
+      "sha256": "87a1b6b56049e2b366f44c174667c84b55031bfde9fe87e04a26e53b541ca190",
+      "bytes": 2456
     },
     {
       "path": "skills/mobile-responsive-design/references/intrinsic-layout.md",

@@ -5,6 +5,7 @@
 - Use one persistent label per control.
 - Put help before the control when users need it to answer.
 - Put errors near the control and connect them programmatically.
+- Validate at the field (on blur or as the value becomes valid), not only when the user submits; a single error summary at submit time is not enough on a phone where the offending field may be scrolled off screen.
 - Preserve values on validation and server errors.
 - Keep a logical tab and reading order.
 
@@ -27,6 +28,10 @@ Use `enterkeyhint` as an enhancement when the next action is clear.
 Default to a single vertical column. Keep coupled short fields side-by-side only when they remain comfortably tappable and readable at compact widths.
 
 Do not place explanatory text in placeholders. Placeholder content disappears during entry and often has weak contrast.
+
+## Prevent focus zoom
+
+iOS Safari auto-zooms the page when a focused input renders text smaller than 16 CSS pixels, which shifts the layout and disorients the user. Give text-entry controls a computed font-size of at least 16px (via a real font-size, not a scaled transform). Do not "fix" this by disabling zoom in the viewport meta tag — that breaks accessibility. Verify by focusing each field on a real iOS browser and confirming the viewport does not jump.
 
 ## Keyboard-open behavior
 
